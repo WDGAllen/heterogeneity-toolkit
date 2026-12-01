@@ -4,6 +4,10 @@ Scripts for running CryoJAX ensemble reweighting on particles prepared by cryoDR
 
 The workflow keeps particle poses fixed during reweighting. The supplied STAR file contains the particle images, CTF parameters, and poses; the CryoJAX configuration sets `estimates_poses: false` so CryoJAX uses those poses instead of re-estimating them.
 
+![CryoJAX ensemble reweighting and particle responsibility overview](images/cryojax_responsibility_overview.png)
+
+*Overview of the CryoJAX reweighting and responsibility-plotting stages described here. CryoDRGN preparation and RECOVAR-specific workflows will be documented separately.*
+
 ## Workflow overview
 
 ```text
