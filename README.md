@@ -15,6 +15,10 @@
 
 A collection of example scripts and custom Jupyter notebook cells for analysing and comparing conformational landscapes across multiple cryo-EM datasets using cryoDRGN. Particle datasets from different experimental conditions are combined before training one model, so their conformational distributions can be compared in a shared latent space. Additional cells for cryoDRGN analysis notebooks support condition-specific PCA and UMAP exploration, interactive conformational cluster selection, particle-index mapping, and generation of representative volumes along paths through the latent space. Together, these tools support interactive exploration of structural heterogeneity and comparison of conformational populations between conditions.
 
+![CryoDRGN shared-space processing overview](images/cryodrgn_processing_overview.png)
+
+*Overview of consensus refinement, combined cryoDRGN training, and comparison of input datasets within the shared UMAP embedding.*
+
 The processing flow follows the [cryoDRGN EMPIAR-10076 tutorial](https://app.notion.com/p/cryodrgn/cryoDRGN-EMPIAR-10076-tutorial-c8728dcc88e744c8827447c3ff094d19), adapted for combining multiple datasets before training. The [official cryoDRGN analysis guide](https://github.com/ml-struct-bio/cryodrgn#6-analysis-of-results) describes the standard PCA, UMAP, trajectory, and notebook outputs.
 
 ### CryoDRGN overview and workflow
